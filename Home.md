@@ -22,11 +22,11 @@ The VESC project was initiated by Benjamin Vedder in [year of initiation] to add
 
 ### How to Use
 
-1. **Hardware Installation**: Provide a detailed guide on how to physically install the VESC into an electric vehicle, including wiring diagrams and necessary components.
+1. **Hardware Installation**: 
 
-2. **Software Configuration**: Explain how to configure the VESC using compatible software, adjusting motor parameters, current limits, and other settings for optimal performance.
+2. **Software Configuration**: 
 
-3. **Troubleshooting**: List common issues and troubleshooting steps to assist users in diagnosing and resolving problems they may encounter.
+3. **Troubleshooting**: 
 
 ### Community and Support
 
