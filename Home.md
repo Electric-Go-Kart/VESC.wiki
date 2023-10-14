@@ -30,7 +30,7 @@ The VESC project was initiated by Benjamin Vedder to address the need for a high
 
 ### Community and Support
 
-Discuss the active communities and forums where users can seek assistance, share experiences, and contribute to the development of the VESC project.
+A continuous list of community and support pages: 
 
 ### References
 
