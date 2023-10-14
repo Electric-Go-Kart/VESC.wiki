@@ -18,7 +18,7 @@ The **VESC (Vedder Electronic Speed Controller)** is an open-source hardware and
 
 ### History
 
-The VESC project was initiated by Benjamin Vedder in [year of initiation] to address the need for a high-performance, open-source motor controller for electric vehicles. The project gained popularity due to its flexibility, efficient motor control, and active community support.
+The VESC project was initiated by Benjamin Vedder to address the need for a high-performance, open-source motor controller for electric vehicles. The project gained popularity due to its flexibility, efficient motor control, and active community support.
 
 ### How to Use
 
